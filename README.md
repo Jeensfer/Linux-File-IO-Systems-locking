@@ -74,7 +74,8 @@ int main(int argc, char *argv[]) {
 
 
 ## OUTPUT
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/5ef58475-2cc4-4108-af1c-a66245d00ae4" />
+<img width="668" height="109" alt="image" src="https://github.com/user-attachments/assets/0b59f5db-6c94-4256-bda9-165a6884bbc0" />
+
 
 
 ## 2.To Write a C program that illustrates files locking
